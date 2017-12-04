@@ -38,3 +38,15 @@ https://developer.mozilla.org/@api/deki/files/5796/=coord_in_R2.png
  参数
  a1 b1 c1 d1 a2 b2 c2 d2 a3 b3 c3 d3 d4 是关于transformation的
  a4 b4 c4 是关于translate的 
+### transform-origin
+定义元素旋转的中心点,默认是元素的中心点(center,center)|(50%,50%)
+transform-origin: x-axis y-axis z-axis|initial|inherit;
+paramers:
+x-axis: x轴方向，possible values:left|center|right|length|%
+y-axis: y轴方向，possible values:left|center|right|length|%
+z-axis: z轴方向, possible values: length (px,em,rem单位长度)
+### ransform-style
+使子元素保留父元素的3d变化(例如父元素，rotateX(180deg),反转，则它的子元素也会同时rotateX(180deg))，必须设置成非叶子元素
+paramers:
+flat  默认值
+preserve-3d 给子元素设置3d效果
