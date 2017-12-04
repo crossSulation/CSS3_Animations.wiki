@@ -31,5 +31,10 @@ https://developer.mozilla.org/@api/deki/files/5796/=coord_in_R2.png
 * perspective(n) 定义一个3d视口，使用于3d变形效果
 ### 各个transform函数的解释
 # transform 2d
-  matrix(n,n,n,n,n,n),其实是matrix(scaleX(),skewY(),skewX(),scaleY(),translateX(),translateY())的综合使用
+  matrix(a, b, c, d, tx, ty),其实是matrix(scaleX(),skewY(),skewX(),scaleY(),translateX(),translateY())的综合使用
+  matrix(a, b, c, d, tx, ty) is a shorthand for matrix3d(a, b, 0, 0, c, d, 0, 0, 0, 0, 1, 0, tx, ty, 0, 1).
 # transform 3d
+ matrix3d(a1, b1, c1, d1, a2, b2, c2, d2, a3, b3, c3, d3, a4, b4, c4, d4)
+ 参数
+ a1 b1 c1 d1 a2 b2 c2 d2 a3 b3 c3 d3 d4 是关于transformation的
+ a4 b4 c4 是关于translate的 
